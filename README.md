@@ -1,136 +1,118 @@
-# 👨‍💻 **Syed Ahmad Ibtehaj Ali**
-🚀 **Senior Computer Vision & AI Engineer** | Python • Deep Learning • Industrial Vision • Django  
-📍 **Italy** | 💼 **5+ Years Experience**
+<p align="center">
+  <a href="https://ibtehajali67.github.io/"><img src="assets/banner.png" width="100%" alt="Syed Ahmad Ibtehaj Ali, Senior Computer Vision Engineer: industrial inspection, 3D vision and robotics"></a>
+</p>
 
----
+<p align="center">
+  <a href="https://ibtehajali67.github.io/"><img alt="View my portfolio" src="https://img.shields.io/badge/View%20my%20portfolio-2f6bff?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/syed-ahmad-ibtehaj-ali/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+  <a href="mailto:ibtihajali67@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email%20me-8f6bff?style=for-the-badge"></a>
+</p>
 
-## ⚡ **Professional Summary**
-Experienced **Computer Vision & AI Engineer** with 5+ years of hands-on experience building intelligent vision systems for industrial and automation applications including:
+<h2>I help machines see, inspect and act</h2>
 
-- 🚆 Railway inspection automation & defect detection
-- 🧀 Industrial object detection (Cheese, Planks, Cloth, Carton, Silicon Materials)
-- 🤖 Robotic perception (voice-controlled navigation, person tracking)
-- 🧠 3D vision pipelines using point clouds and 3D industrial scanners
-- 📊 Predictive analytics (crypto, crop, car, property price forecasting)
-- ☁ Scalable backend deployment via **FastAPI, Django, DRF, Docker, Microservices**
+<p>I build vision systems for industry, from cameras and 3D sensors to deep learning models and deployed software. I currently work on <b>railway infrastructure inspection at Tesmec Rail</b>. Before that, I built defect detection, code reading and robotics systems at Alascom in Milan.</p>
 
----
+<h2>Featured work</h2>
 
-## 🛠 **Tech Stack & Skills**
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ibtehajali67.github.io/#featured"><img src="assets/palletization.jpg" alt="Robotic palletization" width="100%"></a>
+<h3>Robotic palletization</h3>
+<p>Finds the pallet's position and rotation, then plans how to stack the boxes.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://ibtehajali67.github.io/#featured"><img src="assets/anomaly.jpg" alt="Industrial anomaly detection" width="100%"></a>
+<h3>Industrial anomaly detection</h3>
+<p>Learns from defect-free products and highlights abnormal regions.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ibtehajali67.github.io/#featured"><img src="assets/textile.jpg" alt="Textile defect detection" width="100%"></a>
+<h3>Textile defect detection</h3>
+<p>Separates good fabric from wrinkles, creases and weaving defects.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://ibtehajali67.github.io/#featured"><img src="assets/bars.jpg" alt="Bar detection for robotic picking" width="100%"></a>
+<h3>Bar detection for robotic picking</h3>
+<p>Segments coloured bars and measures their angle and centre.</p>
+</td>
+</tr>
+</table>
 
-### 👁 **Computer Vision**
-- Object Detection: YOLOv5, YOLOv8, YOLOv11, YOLOv12, YOLOv26
-- Vision Transformers: Swin Transformer, ViT
-- Tracking: Multi-Object Tracking, Person Tracking
-- Image Processing: OpenCV, Real-Time Vision Pipelines
-- 3D Vision: Point Clouds, 3D Pose Estimation, 3D Laser Profiling
-- Industrial Vision Tools: Halcon, Mech-Mind, MVS, SensoPart SDK
-- 3D Scanners: Photoneo PhoXi 3D, Intel RealSense
-- Cameras: Basler, Hikrobot, Teledyne Dalsa, Keyence, Cognex 3D Profiler
+<p align="center"><a href="https://ibtehajali67.github.io/#featured"><b>See all 15 projects with videos and details →</b></a></p>
 
-### 🧠 **AI & Deep Learning**
-- Frameworks: PyTorch, TensorFlow, Keras, MMDetection, Detectron2
-- Industrial Defect Detection (Supervised & Unsupervised)
-- Time-Series Forecasting: LSTM, RNN for market and pricing predictions
-- NLU & Conversational AI: QA systems, engagement bots, chatbots
+<h2>Tools I use</h2>
 
-### ☁ **Backend & Deployment**
-- Django, FastAPI
-- REST APIs, GraphQL, Dockerized deployment
-- Microservices, Model Serving, Scalable Architecture
-- Real-Time Vision Analytics APIs
+<p><b>Vision and deep learning</b><br>
+<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white">
+<img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=white">
+<img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&amp;logo=opencv&amp;logoColor=white">
+<img alt="YOLO" src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge">
+<img alt="Detectron2" src="https://img.shields.io/badge/Detectron2-3b4a6b?style=for-the-badge"></p>
 
-### 💻 **Programming & Data**
-- Languages: Python, C++, C#, C, R, SQL, HTML5
-- IDEs: VS Code, PyCharm, Visual Studio
-- Data Science Tools: PowerBI, Weka, RapidMiner, Pandas, NumPy, Matplotlib
-- Operating Systems: Windows, Linux Mint
+<p><b>3D and industrial vision</b><br>
+<img alt="Halcon" src="https://img.shields.io/badge/Halcon-0b6e99?style=for-the-badge">
+<img alt="Mech-Mind" src="https://img.shields.io/badge/Mech--Mind-0b6e99?style=for-the-badge">
+<img alt="Photoneo" src="https://img.shields.io/badge/Photoneo-0b6e99?style=for-the-badge">
+<img alt="RealSense" src="https://img.shields.io/badge/RealSense-0b6e99?style=for-the-badge">
+<img alt="Basler" src="https://img.shields.io/badge/Basler-0b6e99?style=for-the-badge">
+<img alt="Keyence" src="https://img.shields.io/badge/Keyence-0b6e99?style=for-the-badge">
+<img alt="Cognex" src="https://img.shields.io/badge/Cognex-0b6e99?style=for-the-badge"></p>
 
----
+<p><b>Software and deployment</b><br>
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
+<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white">
+<img alt="C#" src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge">
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white">
+<img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&amp;logo=django&amp;logoColor=white">
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white">
+<img alt="Linux" src="https://img.shields.io/badge/Linux-444444?style=for-the-badge&amp;logo=linux&amp;logoColor=white"></p>
 
-## 💼 **Work Experience**
+<h2>Experience</h2>
 
-### 🚆 **Senior Computer Vision Engineer — Tesmec Rail, Italy**
-*Feb 2025 – Present*
-- Railway infrastructure defect detection and inspection automation
-- AI-based monitoring & predictive maintenance using real-time vision analytics
+<p><b>Senior Computer Vision Engineer</b> · Tesmec Rail · Italy<br><sub>Feb 2025 – Present</sub></p>
+<ul>
+<li>Own end-to-end vision systems for railway and industrial inspection, from system architecture and data acquisition to deployment</li>
+<li>Develop AI-driven defect detection and analysis, optimized for real-time production use</li>
+<li>Manage data pipelines and quality, and integrate vision systems with databases and backend services</li>
+</ul>
 
-### 🏢 **Computer Vision Engineer — Alascom, Milan, Italy**
-*Dec 2022 – Jan 2025*
-- Built industrial vision pipelines for:
-  - Barcode/QR box selection
-  - Cloth & carton defect detection
-  - Silicon & material retrieval systems
-  - Robotic navigation with person tracking
-- Trained deep learning models for 3D object pose
-- Integrated 2D/3D industrial cameras and 3D scanners
+<p><b>R&amp;D Computer Vision Engineer</b> · Alascom · Milan, Italy<br><sub>Dec 2022 – Jan 2025</sub></p>
+<ul>
+<li>Designed complete machine vision systems, including camera selection, lighting, calibration and software</li>
+<li>Integrated cameras, 3D scanners and vision software with industrial robots, including real-time calibration for human-robot interaction</li>
+<li>Built OCR, QR and barcode reading, cloth and carton defect detection, and 3D object pose solutions</li>
+</ul>
 
-### 🌐 **Artificial Intelligence Engineer — No Borders Innovation (Japanese Company), Pakistan**
-*July 2020 – July 2022*
-- Crypto forecasting using real-time Binance data
-- Crowd detection using transformer models
-- Face swap, reenactment, facial rigging
-- Automated blogging via scraping & summarization
-- QA systems and conversational bots (NLU)
+<p><b>Artificial Intelligence Engineer</b> · No Borders Innovations · Lahore, Pakistan<br><sub>Jul 2020 – Jul 2022</sub></p>
+<ul>
+<li>Trained deep learning models for image analysis, recognition and detection in PyTorch and TensorFlow</li>
+<li>Built chatbots, interactive 3D talking avatars and forecasting applications</li>
+</ul>
 
-### 🔬 **Machine Learning Researcher — KICS, UET Lahore, Pakistan**
-*June 2019 – Jan 2020*
-- Researched CNN, RNN, Faster-RCNN, Mask-RCNN, KNN
-- Built:
-  - Number Plate Recognition (ANPR)
-  - Parking Management System
-  - Attendance Marking System
-  - Surveillance pipelines
+<p><b>Machine Learning Engineer, then Specialist (part-time)</b> · Adan Developers · Remote<br><sub>Jan 2020 – Dec 2022</sub></p>
+<ul>
+<li>Developed 3D bone detection and rigging for humanoid and non-humanoid characters</li>
+<li>Built detection systems and sales data visualization</li>
+</ul>
 
-### 🧩 **Machine Learning Specialist — Adan Developer (Part-Time), Pakistan**
-*Jan 2020 – Dec 2022*
-- 3D bone detection (humanoid & non-humanoid)
-- 3D character and face rigging
-- Data visualization for item-store analytics
+<p><b>Computer Vision Engineer</b> · KICS, UET Lahore · Pakistan<br><sub>Jun 2019 – Dec 2019</sub></p>
+<ul>
+<li>Designed and trained CNN architectures in a computer vision research lab</li>
+<li>Built number plate recognition with Faster R-CNN and face-based attendance with Mask R-CNN</li>
+</ul>
 
----
+<h2>Education and languages</h2>
 
-## 🎓 **Education**
-**Bachelor of Science — Computer Science**  
-🏛 *University of Engineering & Technology (UET), Lahore*  
-📊 **GPA: 3.45**
+<ul>
+<li><b>BSc in Computer Science</b>, University of Engineering &amp; Technology (UET), Lahore, 2016–2020</li>
+<li><b>Funded final-year project:</b> driver monitoring system, sponsored by Ignite National Technology Fund</li>
+<li><b>Coursera certificates:</b> PyTorch object localization, neural networks and deep learning</li>
+<li><b>Languages:</b> English (C1), Italian (A2), Urdu (native)</li>
+</ul>
 
----
+<h2>Let's talk</h2>
 
-## 🏆 **Awarded Project**
-### 🚘 **Driver Activities Detection & Monitoring System** *(Ignite National Technical Fund — Sponsored)*
-- Detects: Smoking, Drowsiness, Drinking, Mobile Usage while driving
-- Deep Learning-based AI safety system
-
----
-
-## 🌍 **Languages**
-- **English:** C1 — Professional Proficiency  
-- **Italian:** A2 — Beginner  
-
----
-
-## 🔗 **Profiles & Portfolio**
-- 💼 **LinkedIn:** `syed-ahmad-ibtehaj-ali`  
-- 🧩 **GitHub:** `ibtehajali67`  
-- 💬 **StackOverflow:** Active contributor  
-
----
-
-## 📌 **Featured Project Ideas to Pin**
-Once you create your repos, pin projects like:
-
-- `industrial-vision-automation`
-- `3d-pose-pointcloud`
-- `vision-api-fastapi`
-- `vision-model-training`
-- `crypto-forecast-lstm`
-
----
-
-## 📫 **Contact**
-📧 **Email:** `ibtihajali67@gmail.com`
-
----
-
-⭐ _I build AI-powered vision systems that help machines understand the world._
+<p>Working on inspection, 3D vision or robotics? <a href="mailto:ibtihajali67@gmail.com">Send me an email</a> or <a href="https://www.linkedin.com/in/syed-ahmad-ibtehaj-ali/">message me on LinkedIn</a>.</p>
