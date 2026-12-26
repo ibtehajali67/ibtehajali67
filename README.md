@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://ibtehajali67.github.io/"><img alt="View my portfolio" src="https://img.shields.io/badge/View%20my%20portfolio-2f6bff?style=for-the-badge"></a>
+  <a href="https://ibtehajali67.github.io/assets/Syed-Ahmad-Ibtehaj-Ali-CV.pdf"><img alt="Download CV" src="https://img.shields.io/badge/Download%20CV-1a7f5a?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/syed-ahmad-ibtehaj-ali/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
   <a href="mailto:ibtihajali67@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email%20me-8f6bff?style=for-the-badge"></a>
 </p>
