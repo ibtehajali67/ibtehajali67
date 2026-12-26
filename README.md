@@ -44,6 +44,12 @@
 
 <p align="center"><a href="https://ibtehajali67.github.io/#featured"><b>See all 15 projects with videos and details →</b></a></p>
 
+<h2>Open-source demo</h2>
+
+<a href="https://github.com/ibtehajali67/industrial-anomaly-detection"><img src="assets/pcb-anomaly-demo.jpg" alt="A defective circuit board next to its anomaly map" width="100%"></a>
+
+<p><a href="https://github.com/ibtehajali67/industrial-anomaly-detection"><b>Circuit board defect detection</b></a><br>PatchCore in PyTorch, trained on good boards only. 96.3% mean image AUROC on the four PCB categories of the public VisA dataset, with tests and ONNX export.<br><sub>Image adapted from the <a href="https://github.com/amazon-science/spot-diff">VisA dataset</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</sub></p>
+
 <h2>Tools I use</h2>
 
 <p><b>Vision and deep learning</b><br>
