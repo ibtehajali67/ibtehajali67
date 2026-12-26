@@ -73,6 +73,13 @@
 <h2>Experience</h2>
 
 <p><b>Senior Computer Vision Engineer</b> · Tesmec Rail · Italy<br><sub>Feb 2025 – Present</sub></p>
+<ul>
+<li>Design, develop and manage end-to-end AI vision systems for industrial and railway infrastructure applications</li>
+<li>Develop AI-driven inspection and defect detection solutions</li>
+<li>Manage data pipelines, including collection, processing, validation and quality</li>
+<li>Integrate vision systems with databases, backend services and industrial platforms</li>
+<li>Optimize AI solutions for real-time processing and reliability in production</li>
+</ul>
 
 <p><b>R&amp;D Computer Vision Engineer</b> · Alascom · Milan, Italy<br><sub>Dec 2022 – Jan 2025</sub></p>
 <ul>
