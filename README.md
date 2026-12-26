@@ -89,10 +89,12 @@
 <li>Built OCR, QR and barcode reading, cloth and carton defect detection, and 3D object pose solutions</li>
 </ul>
 
-<p><b>Artificial Intelligence Engineer</b> · No Borders Innovations · Lahore, Pakistan<br><sub>Jul 2020 – Jul 2022</sub></p>
+<p><b>Artificial Intelligence Engineer</b> · NOBORDER.z Innovations (Japanese company) · Lahore, Pakistan<br><sub>Jul 2020 – Jul 2022</sub></p>
 <ul>
 <li>Trained deep learning models for image analysis, recognition and detection in PyTorch and TensorFlow</li>
-<li>Built chatbots, interactive 3D talking avatars and forecasting applications</li>
+<li>Built object detection and classification for crowd scenes using Swin Transformer</li>
+<li>Developed 2D virtual try-on and interactive 3D talking avatars with voice-based conversation</li>
+<li>Built chatbots, question-answering systems and BERT-based news classification</li>
 </ul>
 
 <p><b>Machine Learning Engineer, then Specialist (part-time)</b> · Adan Developers · Remote<br><sub>Jan 2020 – Dec 2022</sub></p>
