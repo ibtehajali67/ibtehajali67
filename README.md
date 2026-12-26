@@ -10,7 +10,7 @@
 
 <h2>I help machines see, inspect and act</h2>
 
-<p>I build vision systems for industry, from cameras and 3D sensors to deep learning models and deployed software. I currently work on <b>railway infrastructure inspection at Tesmec Rail</b>. Before that, I built defect detection, code reading and robotics systems at Alascom in Milan.</p>
+<p>I build vision systems for industry, from cameras and 3D sensors to deep learning models and deployed software. I am currently a <b>Senior Computer Vision Engineer at Tesmec Rail</b>. Before that, I built defect detection, code reading and robotics systems at Alascom in Milan.</p>
 
 <h2>Featured work</h2>
 
@@ -73,11 +73,6 @@
 <h2>Experience</h2>
 
 <p><b>Senior Computer Vision Engineer</b> · Tesmec Rail · Italy<br><sub>Feb 2025 – Present</sub></p>
-<ul>
-<li>Own end-to-end vision systems for railway and industrial inspection, from system architecture and data acquisition to deployment</li>
-<li>Develop AI-driven defect detection and analysis, optimized for real-time production use</li>
-<li>Manage data pipelines and quality, and integrate vision systems with databases and backend services</li>
-</ul>
 
 <p><b>R&amp;D Computer Vision Engineer</b> · Alascom · Milan, Italy<br><sub>Dec 2022 – Jan 2025</sub></p>
 <ul>
